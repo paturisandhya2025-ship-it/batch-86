@@ -1,6 +1,3 @@
 Welcome to devops
 The courses offered here:
  -Devops
-
- Contact details
-    +91 9343434343
