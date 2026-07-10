@@ -1,5 +1,9 @@
 Welcome to devops
 The courses offered here:
+<<<<<<< HEAD
  -Devops
 Contact Details
  -9392876434
+=======
+ -Devops
+>>>>>>> a62a2e6 (Revert "added contact details")
