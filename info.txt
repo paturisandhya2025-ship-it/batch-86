@@ -1,10 +1,5 @@
 Welcome to devops
 The courses offered here:
-<<<<<<< HEAD
- -Devops
-Contact Details
- -9392876434
-=======
  -Devops
 Contact Details
     82949343434
